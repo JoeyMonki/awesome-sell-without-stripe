@@ -1,0 +1,148 @@
+[
+  {
+    "id": "biostore-yearly",
+    "name": "BioStore Pro (Yearly)",
+    "monthlyFixedUsd": 4.5,
+    "platformPercent": 0,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": false,
+    "payoutRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT Wire"
+    ],
+    "url": "https://biostore.cc/pricing"
+  },
+  {
+    "id": "biostore-monthly",
+    "name": "BioStore Pro (Monthly)",
+    "monthlyFixedUsd": 9,
+    "platformPercent": 0,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": false,
+    "payoutRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT Wire"
+    ],
+    "url": "https://biostore.cc/pricing"
+  },
+  {
+    "id": "gumroad",
+    "name": "Gumroad (Direct)",
+    "monthlyFixedUsd": 0,
+    "platformPercent": 0.1,
+    "perOrderFixedUsd": 0.5,
+    "requiresLocalStripe": false,
+    "payoutRails": [
+      "Direct Bank (select countries)",
+      "Payoneer",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/gumroad"
+  },
+  {
+    "id": "stan-store",
+    "name": "Stan Store (Creator)",
+    "monthlyFixedUsd": 29,
+    "platformPercent": 0,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe Connect",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/stan-store"
+  },
+  {
+    "id": "payhip-free",
+    "name": "Payhip (Free Forever)",
+    "monthlyFixedUsd": 0,
+    "platformPercent": 0.05,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/payhip"
+  },
+  {
+    "id": "payhip-pro",
+    "name": "Payhip (Pro)",
+    "monthlyFixedUsd": 99,
+    "platformPercent": 0,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/payhip"
+  },
+  {
+    "id": "podia-mover",
+    "name": "Podia (Mover)",
+    "monthlyFixedUsd": 39,
+    "platformPercent": 0.05,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/podia"
+  },
+  {
+    "id": "podia-shaker",
+    "name": "Podia (Shaker)",
+    "monthlyFixedUsd": 89,
+    "platformPercent": 0,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/podia"
+  },
+  {
+    "id": "beacons-free",
+    "name": "Beacons.ai (Free Store)",
+    "monthlyFixedUsd": 0,
+    "platformPercent": 0.09,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe",
+      "PayPal"
+    ],
+    "url": "https://biostore.cc/vs/beacons"
+  },
+  {
+    "id": "linktree-free",
+    "name": "Linktree (Free/Starter)",
+    "monthlyFixedUsd": 0,
+    "platformPercent": 0.12,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe",
+      "PayPal",
+      "Square"
+    ],
+    "url": "https://biostore.cc/vs/linktree"
+  },
+  {
+    "id": "pillar",
+    "name": "Pillar.io (Creator)",
+    "monthlyFixedUsd": 29,
+    "platformPercent": 0,
+    "perOrderFixedUsd": 0,
+    "requiresLocalStripe": true,
+    "payoutRails": [
+      "Stripe"
+    ],
+    "url": "https://biostore.cc/vs/pillar"
+  }
+]

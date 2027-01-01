@@ -1,0 +1,29 @@
+{
+  "name": "awesome-sell-without-stripe",
+  "version": "1.0.0",
+  "description": "2027 curated guide, 20-country non-Stripe payout matrix, and zero-dependency creator platform fee benchmark CLI.",
+  "type": "module",
+  "bin": {
+    "creator-fee-calc": "./bin/fee-calc.mjs"
+  },
+  "scripts": {
+    "calc": "node bin/fee-calc.mjs --revenue 2000 --price 29"
+  },
+  "keywords": [
+    "sell-without-stripe",
+    "creator-economy",
+    "digital-products",
+    "stripe-alternatives",
+    "gumroad-alternative",
+    "lemon-squeezy-alternative",
+    "global-payouts",
+    "wise",
+    "payoneer"
+  ],
+  "homepage": "https://biostore.cc/sell-without-stripe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoeyMonki/awesome-sell-without-stripe.git"
+  },
+  "license": "MIT"
+}

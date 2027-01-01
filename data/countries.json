@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "china",
+    "country": "China",
+    "region": "East Asia",
+    "stripeStatus": "Not supported natively",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "india",
+    "country": "India",
+    "region": "South Asia",
+    "stripeStatus": "Invite-only / strict onboarding",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "taiwan",
+    "country": "Taiwan",
+    "region": "East Asia",
+    "stripeStatus": "Not supported natively",
+    "recommendedRails": [
+      "SWIFT Wire",
+      "Payoneer USD (ACH)",
+      "Wise USD"
+    ]
+  },
+  {
+    "slug": "pakistan",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "bangladesh",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "SWIFT Wire"
+    ]
+  },
+  {
+    "slug": "philippines",
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "stripeStatus": "Not supported natively",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "indonesia",
+    "country": "Indonesia",
+    "region": "Southeast Asia",
+    "stripeStatus": "Invite-only / limited",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "vietnam",
+    "country": "Vietnam",
+    "region": "Southeast Asia",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "malaysia",
+    "country": "Malaysia",
+    "region": "Southeast Asia",
+    "stripeStatus": "Supported (strict individual KYC)",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "nigeria",
+    "country": "Nigeria",
+    "region": "Africa",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "egypt",
+    "country": "Egypt",
+    "region": "MENA",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "SWIFT Wire"
+    ]
+  },
+  {
+    "slug": "saudi-arabia",
+    "country": "Saudi Arabia",
+    "region": "MENA",
+    "stripeStatus": "Not supported natively",
+    "recommendedRails": [
+      "SWIFT Wire",
+      "Payoneer USD (ACH)",
+      "Wise USD"
+    ]
+  },
+  {
+    "slug": "turkey",
+    "country": "Turkey",
+    "region": "MENA / Europe",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "south-africa",
+    "country": "South Africa",
+    "region": "Africa",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "kenya",
+    "country": "Kenya",
+    "region": "Africa",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "morocco",
+    "country": "Morocco",
+    "region": "MENA",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "SWIFT Wire"
+    ]
+  },
+  {
+    "slug": "brazil",
+    "country": "Brazil",
+    "region": "Latin America",
+    "stripeStatus": "Local BRL focus / FX friction",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "argentina",
+    "country": "Argentina",
+    "region": "Latin America",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "colombia",
+    "country": "Colombia",
+    "region": "Latin America",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Wise USD (ACH)",
+      "Payoneer USD (ACH)",
+      "SWIFT"
+    ]
+  },
+  {
+    "slug": "ukraine",
+    "country": "Ukraine",
+    "region": "Eastern Europe",
+    "stripeStatus": "Not supported",
+    "recommendedRails": [
+      "Payoneer USD (ACH)",
+      "Wise USD (ACH)",
+      "SWIFT"
+    ]
+  }
+]
